@@ -6,3 +6,5 @@ Considering to create a wiki and publish changes ad hoc, instead publishing the 
 
 #### Status
 Currently exploring how to do best without the use of a dedicated homepage.
+
+[ToDo](https://github.com/rwbl/domoticz-homeautomation-workbook/wiki/ToDo)
