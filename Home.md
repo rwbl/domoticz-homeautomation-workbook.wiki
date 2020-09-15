@@ -1,4 +1,4 @@
-# Welcome to the domoticz-homeautomation-workbook wiki!
+# Welcome to the Domoticz Homeautomation Workbook Wiki!
 **This is a test page.**
 ### Why
 The workbook is rather growing. The PDF document has reached in the meantime more than 625 pages. 
